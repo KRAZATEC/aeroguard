@@ -1,0 +1,15 @@
+.venv/
+node_modules/
+.env
+.env.local
+data/
+docs/proof-*.png
+docs/*-results.xml
+*.log
+__pycache__/
+.pytest_cache/
+dist/
+*.zip
+*.onnx
+.ruff_cache/
+test-results/
